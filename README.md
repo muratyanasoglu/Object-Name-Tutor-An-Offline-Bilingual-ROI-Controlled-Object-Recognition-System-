@@ -232,3 +232,8 @@ For questions, issues, or suggestions, please open an issue on GitHub.
 ---
 
 **Note**: This application processes all data locally. No images or personal information are transmitted over the network. Your privacy is protected.
+
+
+Developed By Muhammed Murat Yanaşoğlu
+MSc. Artificial Intelligence Engineering Student
+Near East University
