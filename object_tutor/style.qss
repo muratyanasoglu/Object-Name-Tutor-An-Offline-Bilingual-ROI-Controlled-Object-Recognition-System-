@@ -1,0 +1,7 @@
+QMainWindow { background: #111; }
+QToolBar { background: #222; border: none; }
+QLabel { color: #ddd; }
+QComboBox, QDoubleSpinBox, QCheckBox { color: #ddd; background: #333; }
+QPushButton { color: #eee; background: #444; border: 1px solid #555; padding: 4px 8px; }
+QStatusBar { background: #222; color: #bbb; }
+QListWidget { background: #1a1a1a; color: #ddd; border: 1px solid #333; }

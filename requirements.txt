@@ -1,0 +1,10 @@
+onnxruntime
+numpy
+opencv-python
+pyqt5
+pyttsx3
+torch
+torchvision
+matplotlib
+ultralytics
+requests

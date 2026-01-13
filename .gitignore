@@ -1,0 +1,72 @@
+# Personal Information - Files containing personal data
+# These files contain personal information (name, university, location, user paths)
+# and should not be committed to public repositories
+
+# All documentation files (markdown, HTML, and documentation folders)
+# Exception: README files should be included
+!README.md
+!README.tr.md
+*.md
+*.html
+docs/
+Article/
+
+# Build and dist directories (contain user paths)
+build/
+dist/
+
+# Model files (too large for GitHub, users should download separately)
+*.pt
+*.onnx
+*.onnx.data
+models/
+
+# Test files (not needed for production)
+test_*.py
+tests/
+TEST_*.md
+
+# Analysis, summary, and roadmap files
+*_ANALYSIS.md
+*_SUMMARY.md
+*_ROADMAP.md
+*_IMPROVEMENTS.md
+*_RESULTS.md
+*_MAXIMIZATION.md
+
+# PyInstaller spec files (build configuration, not needed in repo)
+*.spec
+
+# Unused/legacy directories
+adtool/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.log
+*.tmp
+*.bak
+*.backup
+

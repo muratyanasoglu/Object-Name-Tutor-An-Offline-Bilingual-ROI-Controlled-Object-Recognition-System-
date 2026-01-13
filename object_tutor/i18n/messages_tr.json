@@ -1,0 +1,11 @@
+{
+  "webcam_unavailable": "Webcam kullanılamıyor veya meşgul.",
+  "turkish_voice_missing": "Türkçe ses bulunamadı. İngilizce ile devam ediliyor.",
+  "onnx_missing": "ONNX modeli bulunamadı. PyTorch'a geçiliyor.",
+  "model_load_failed": "Model yüklenemedi.",
+  "save_snapshot_success": "Anlık görüntü kaydedildi.",
+  "export_csv_success": "CSV dışa aktarıldı.",
+  "export_csv_empty": "Dışa aktarılacak tespit yok.",
+  "open_image_failed": "Görüntü açılamadı.",
+  "hint_auto_tts": "Oto TTS yeni nesneleri bir kez seslendirir."
+}

@@ -1,0 +1,11 @@
+{
+  "webcam_unavailable": "Webcam not available or busy.",
+  "turkish_voice_missing": "Turkish voice not found. Speaking in English.",
+  "onnx_missing": "ONNX model not found. Falling back to PyTorch.",
+  "model_load_failed": "Model failed to load.",
+  "save_snapshot_success": "Snapshot saved.",
+  "export_csv_success": "CSV exported.",
+  "export_csv_empty": "No detections to export.",
+  "open_image_failed": "Failed to open image.",
+  "hint_auto_tts": "Auto TTS will speak new objects once."
+}
