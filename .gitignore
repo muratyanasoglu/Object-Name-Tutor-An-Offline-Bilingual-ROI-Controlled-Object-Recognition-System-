@@ -3,9 +3,11 @@
 # and should not be committed to public repositories
 
 # All documentation files (markdown, HTML, and documentation folders)
-# Exception: README files should be included
+# Exception: README files should be included - these must come BEFORE the general *.md rule
 !README.md
 !README.tr.md
+
+# All markdown files except README files (general rule comes after exceptions)
 *.md
 *.html
 docs/
