@@ -51,3 +51,10 @@ Dağıtım için `ObjectNameTutor.exe` (ve modele gömülmediyse `models\yolov8n
 
 ## Daha Fazla
 - `docs/architecture.md`, `docs/install.md`, `docs/usage.md`, `docs/packaging.md`, `docs/extending.md`, `docs/troubleshooting.md`
+
+
+Daha Fazla Bilgi İçin İngilizce README.md dosyasını ziyaret edebilirsiniz.
+
+Muhammed Murat Yanaşoğlu
+MSc. Artificial Intelligence Engineering Student
+Near East University
